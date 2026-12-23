@@ -46,7 +46,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:#0e1425}
 .lz{position:fixed;inset:0;overflow:hidden}
 .lz>section{position:absolute;left:50%;top:50%;width:1920px;height:1080px;margin:-540px 0 0 -960px;transform:scale(var(--z,1));overflow:hidden;-webkit-font-smoothing:antialiased}
 .entra{animation:ver .45s ease-out both}
-.ayuda{position:fixed;right:16px;bottom:16px;z-index:5;display:flex;gap:6px;opacity:0;transition:opacity .3s}.vis .ayuda,.ayuda:focus-within{opacity:1}
+.ayuda{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:5;display:flex;gap:6px;opacity:0;transition:opacity .3s}.vis .ayuda,.ayuda:focus-within{opacity:1}
 .ayuda button{width:44px;height:44px;border:0;background:#16203b;color:#e1f0a8;font:500 16px/1 'Geist Mono',monospace;cursor:pointer}.ayuda button:hover{background:#324988}.ayuda button:focus-visible{outline:2px solid #e1f0a8}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 @media print{.ayuda{display:none}}
